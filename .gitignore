@@ -1,0 +1,9 @@
+bin/
+*.exe
+*.test
+*.sqlite3
+.env
+.vscode/
+.idea/
+*.log
+coverage.out
